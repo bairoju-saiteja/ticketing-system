@@ -1,0 +1,270 @@
+[
+  {
+    "user_id": "50dd017c-dbef-45b5-bd3b-23c5cd5cd008",
+    "name": "Teja",
+    "password": "1212",
+    "hash_password": "$2a$10$w.//6MJiPY8k6VW9suAe4.WQ6HeykZt6Np/zZcULqlwPszlN8rSBC",
+    "tickets_booked": [
+      {
+        "ticket_id": "519479",
+        "user_id": "50dd017c-dbef-45b5-bd3b-23c5cd5cd008",
+        "source": "mumbai",
+        "seat_no": "00",
+        "date_of_travel": "12",
+        "train": {
+          "train_id": "macs",
+          "train_no": "10001",
+          "seats": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "source": "mumbai",
+          "stations": [
+            "bangalore",
+            "odisha",
+            "hyderabad"
+          ]
+        },
+        "destination": "odisha"
+      },
+      {
+        "ticket_id": "521828",
+        "user_id": "50dd017c-dbef-45b5-bd3b-23c5cd5cd008",
+        "source": "mumbai",
+        "seat_no": "03",
+        "date_of_travel": "12",
+        "train": {
+          "train_id": "macs",
+          "train_no": "10001",
+          "seats": [
+            [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "source": "mumbai",
+          "stations": [
+            "bangalore",
+            "odisha",
+            "hyderabad"
+          ]
+        },
+        "destination": "odisha"
+      },
+      {
+        "ticket_id": "942568",
+        "user_id": "50dd017c-dbef-45b5-bd3b-23c5cd5cd008",
+        "source": "mumbai",
+        "seat_no": "03",
+        "date_of_travel": "12",
+        "train": {
+          "train_id": "macs",
+          "train_no": "10001",
+          "seats": [
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "source": "mumbai",
+          "stations": [
+            "bangalore",
+            "odisha",
+            "hyderabad"
+          ]
+        },
+        "destination": "odisha"
+      },
+      {
+        "ticket_id": "289459",
+        "user_id": "50dd017c-dbef-45b5-bd3b-23c5cd5cd008",
+        "source": "mumbai",
+        "seat_no": "02",
+        "date_of_travel": "12",
+        "train": {
+          "train_id": "macs",
+          "train_no": "10001",
+          "seats": [
+            [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "source": "mumbai",
+          "stations": [
+            "bangalore",
+            "odisha",
+            "hyderabad"
+          ]
+        },
+        "destination": "odisha"
+      },
+      {
+        "ticket_id": "668730",
+        "user_id": "50dd017c-dbef-45b5-bd3b-23c5cd5cd008",
+        "source": "mumbai",
+        "seat_no": "11",
+        "date_of_travel": "12",
+        "train": {
+          "train_id": "macs",
+          "train_no": "10001",
+          "seats": [
+            [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "source": "mumbai",
+          "stations": [
+            "bangalore",
+            "odisha",
+            "hyderabad"
+          ]
+        },
+        "destination": "odisha"
+      }
+    ]
+  }
+]
